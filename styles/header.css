@@ -1,0 +1,95 @@
+#header{
+  padding: 0;
+  height: 750px;
+  background-image: url("../assets/images/Background_Intro.png");
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  div:nth-child(1){
+    margin-inline: 180px;
+    padding-top: 3px;
+
+    div:nth-child(1){
+      width: 680px;
+    }
+  }
+  
+  .info{
+    padding-bottom: 80px;
+    width: 1040px;
+
+  }
+}
+
+#perfil{
+  margin-top: 94px;
+  gap: 3px;
+  display: flex;
+  justify-content: center;
+  height: 112px;
+  margin-bottom: 56px;
+  .avatar{
+    position: relative;
+    border-radius: 50%;
+    padding: 2px;
+    background: var(--principal-color-red);
+  }
+  .icon{
+    position: absolute;
+    height: 32px;
+    align-self: self-end;
+    padding-left: 90px;
+  }
+
+}
+
+h2{
+  font: var(--text-inconsolata);
+  color: var(--base-color-gray-200);
+
+  span{
+    color: var(--principal-color-red);
+  }
+  padding-bottom: 8px;
+}
+
+h1{
+  font: var(--text-asap-lg);
+  color: var(--base-color-gray-100);
+  padding-bottom: 20px;
+}
+
+p{
+  font: var(--ttext-maven-pro-sm);
+  color: var(--base-color-gray-300);
+}
+
+#redes{
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  padding-bottom: 94px;
+
+  section{
+    display: flex;
+    padding-block: 8px;
+    padding-inline: 16px;
+    background-color: var(--base-color-gray-400);
+    border-radius: 40px;
+    text-align: center;
+
+    img{
+      padding-right: 8px;
+      height: 24px;
+      
+    }
+    span{
+      align-self: center;
+      font: var(--ttext-maven-pro-md);
+      color: var(--base-color-gray-200);
+    }
+  }
+}
