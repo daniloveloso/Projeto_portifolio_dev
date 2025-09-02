@@ -1,0 +1,64 @@
+main{
+  background-color: var(--base-color-gray-500);
+  justify-items: center;
+}
+
+#title{
+  display: grid;
+  justify-content: center;
+  text-align: center;
+}
+
+h2{
+  padding-bottom: 56px;
+  font: var(--text-asap-md);
+  color: var(--base-color-gray-100);
+}
+
+h3{
+  padding-top: 72px;
+  font: var(--text-inconsolata);
+  color: var(--principal-color-red);
+}
+
+#projects{
+  display: grid;
+  width: 1040px;
+  margin-inline: auto;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  padding-bottom: 144px;
+}
+
+.card{
+  height: 280px;
+  width: 330px;
+  background-color: var(--base-color-gray-400);
+  border-radius: 12px;
+  display: grid;
+  justify-content: center;
+  
+  img{
+    margin: 12px;
+    width: 306px;
+    height: 156;
+    border-radius: 12px;
+    object-fit: cover;
+    margin-bottom: 20px;
+  }
+
+  .content{
+    padding: 8px 12px 12px 12px;
+  }
+  h4{
+    padding: 4px;
+    font: var(--text-asap-sm);
+    color: var(--base-color-gray-100);
+  }
+
+  p{
+    padding: 4px;
+    font: var(--text-maven-pro-sm);
+    color: var(--base-color-gray-200);
+  }
+}
