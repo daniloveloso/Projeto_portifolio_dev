@@ -50,15 +50,38 @@ h3{
   .content{
     padding: 8px 12px 12px 12px;
   }
-  h4{
-    padding: 4px;
-    font: var(--text-asap-sm);
-    color: var(--base-color-gray-100);
-  }
+}
 
-  p{
-    padding: 4px;
-    font: var(--text-maven-pro-sm);
-    color: var(--base-color-gray-200);
+h4{
+  padding: 4px;
+  font: var(--text-asap-sm);
+  color: var(--base-color-gray-100);
+}
+
+p{
+  padding: 4px;
+  font: var(--text-maven-pro-sm);
+  color: var(--base-color-gray-200);
+}
+
+#negocios{
+  background-color: var(--base-color-gray-600);
+  padding-bottom: 120px;
+
+  .service{
+    width: 888px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-inline: auto;
+
+  }
+  .card-service{
+    width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid var(--base-color-gray-500);
+  }
+  img{
+    padding-bottom: 20px;
   }
 }
