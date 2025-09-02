@@ -1,0 +1,54 @@
+footer{
+  height: 787px;
+  background-image: url("../assets/images/Background_Contacts.png");
+  background-size: cover;
+  padding-top: 128px;
+
+  #title-footer{
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+    padding-bottom: 48px;
+  }
+
+  h3{
+    padding-top: 0;
+    color: var(--principal-color-purple);
+  }
+  h2{
+    padding-block: 8px;
+  }
+  p{
+    font: var(text-maven-pro-md);
+    color: var(--base-color-gray-200);
+  }
+  #redes-sociais{
+    display: grid;
+    gap: 16px;
+    /* justify-content: center; */
+    justify-items: center;
+  }
+  .card-redes{
+    display: flex;
+    width: 400px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    background-color: var(--base-color-gray-400);
+    align-items: center;
+    
+
+    img{
+      padding: 20px;
+    }
+
+    span{
+      text-align: center;
+      font: var(--text-maven-pro-md);
+      color: var(--base-color-gray-200);
+    }
+
+    img:nth-child(3){
+      margin-left: auto;
+    }
+  }
+}
